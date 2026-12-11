@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T06:55:27+09:00",
+  "updatedAt": "2026-12-11T09:55:23+09:00",
   "services": [
-    { "name": "Muse", "remainingPercent": 100, "resetAt": "2026-12-17T21:55:00+09:00", "note": "追加トークン: 2B tokens 残り（0%使用）" }
+    { "name": "Muse", "remainingPercent": 99, "resetAt": "2026-12-17T21:55:00+09:00", "note": "追加トークン: 2B tokens 残り（0%使用）" }
   ]
 }
