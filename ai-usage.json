@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T18:55:25+09:00",
+  "updatedAt": "2026-12-27T21:55:23+09:00",
   "services": [
     {
       "name": "Muse",
-      "remainingPercent": 93,
+      "remainingPercent": 92,
       "resetAt": "2026-12-31T22:17:00+09:00",
       "note": "追加トークン: 20億トークン 残り（0%使用）"
     }
